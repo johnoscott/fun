@@ -1,0 +1,44 @@
+{
+ "web": {
+  "https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=VT323&display=swap": {
+   "fetched": "2026-12-07T05:08:27Z",
+   "file": "web/fonts.googleapis.com/css2-7d8d3c53.css",
+   "sha256": "9e16a7a9f37ff033f88d4ebc65d19395a65084bc623f07d67157efc9f4846979"
+  },
+  "https://fonts.gstatic.com/s/silkscreen/v6/m8JUjfVPf62XiF7kO-i9aAhAfmKi2PmeBvYdbA.woff2": {
+   "fetched": "2026-12-07T05:08:27Z",
+   "file": "web/fonts.gstatic.com/s/silkscreen/v6/m8JUjfVPf62XiF7kO-i9aAhAfmKi2PmeBvYdbA.woff2",
+   "sha256": "1bec363fff2816f3a27a015e2bdc8005d2cdab5909ce1208d863ed6482c492cd"
+  },
+  "https://fonts.gstatic.com/s/silkscreen/v6/m8JUjfVPf62XiF7kO-i9aAhAfmyi2PmeBvY.woff2": {
+   "fetched": "2026-12-07T05:08:27Z",
+   "file": "web/fonts.gstatic.com/s/silkscreen/v6/m8JUjfVPf62XiF7kO-i9aAhAfmyi2PmeBvY.woff2",
+   "sha256": "30ad65d8dff39d9154b3e43fedfaeaea9767468238ea633272304b6fc82bdca7"
+  },
+  "https://fonts.gstatic.com/s/silkscreen/v6/m8JXjfVPf62XiF7kO-i9YL1la0GA1dOkDw.woff2": {
+   "fetched": "2026-12-07T05:08:26Z",
+   "file": "web/fonts.gstatic.com/s/silkscreen/v6/m8JXjfVPf62XiF7kO-i9YL1la0GA1dOkDw.woff2",
+   "sha256": "5ae60a8bb15c2065126fdf5af9912cd548be48fd43f19d543b69b95ee0314240"
+  },
+  "https://fonts.gstatic.com/s/silkscreen/v6/m8JXjfVPf62XiF7kO-i9YLNla0GA1dM.woff2": {
+   "fetched": "2026-12-07T05:08:26Z",
+   "file": "web/fonts.gstatic.com/s/silkscreen/v6/m8JXjfVPf62XiF7kO-i9YLNla0GA1dM.woff2",
+   "sha256": "17bb6d80eeea10c69887aa64a1b48e70a3f540de50480da9ec933fac1996bf97"
+  },
+  "https://fonts.gstatic.com/s/vt323/v18/pxiKyp0ihIEF2isQFJXUdVNFKPY.woff2": {
+   "fetched": "2026-12-07T05:08:27Z",
+   "file": "web/fonts.gstatic.com/s/vt323/v18/pxiKyp0ihIEF2isQFJXUdVNFKPY.woff2",
+   "sha256": "0ee3d783a89f050280fb48f7fec8602c6922da1716856f75089e4c77d61de9c7"
+  },
+  "https://fonts.gstatic.com/s/vt323/v18/pxiKyp0ihIEF2isRFJXUdVNFKPY.woff2": {
+   "fetched": "2026-12-07T05:08:27Z",
+   "file": "web/fonts.gstatic.com/s/vt323/v18/pxiKyp0ihIEF2isRFJXUdVNFKPY.woff2",
+   "sha256": "dcbaf698a44537496c6d2774f775af8b6f382d9f1773f1b408bd01fe515ae8bc"
+  },
+  "https://fonts.gstatic.com/s/vt323/v18/pxiKyp0ihIEF2isfFJXUdVNF.woff2": {
+   "fetched": "2026-12-07T05:08:27Z",
+   "file": "web/fonts.gstatic.com/s/vt323/v18/pxiKyp0ihIEF2isfFJXUdVNF.woff2",
+   "sha256": "043a60145af2ddbcd0a6452625cb0bfc4e18b222c76dcd1d4a0106715472faba"
+  }
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "web": {
+  "https://fonts.googleapis.com/css2?family=Bangers&family=Archivo+Narrow:wght@500;700&display=swap": {
+   "fetched": "2026-12-07T05:09:18Z",
+   "file": "web/fonts.googleapis.com/css2-07a36c37.css",
+   "sha256": "554545ae43174432227214457691deffe968df901c3f4069d69447210779331f"
+  },
+  "https://fonts.gstatic.com/s/archivonarrow/v35/tss0ApVBdCYD5Q7hcxTE1ArZ0bb-iXxw2d8oBxk.woff2": {
+   "fetched": "2026-12-07T05:09:18Z",
+   "file": "web/fonts.gstatic.com/s/archivonarrow/v35/tss0ApVBdCYD5Q7hcxTE1ArZ0bb-iXxw2d8oBxk.woff2",
+   "sha256": "db821b657f1d6b362a8bbddb4452073d156cea76854a157d3b33b4a999fcebfa"
+  },
+  "https://fonts.gstatic.com/s/archivonarrow/v35/tss0ApVBdCYD5Q7hcxTE1ArZ0bb_iXxw2d8oBxk.woff2": {
+   "fetched": "2026-12-07T05:09:18Z",
+   "file": "web/fonts.gstatic.com/s/archivonarrow/v35/tss0ApVBdCYD5Q7hcxTE1ArZ0bb_iXxw2d8oBxk.woff2",
+   "sha256": "36bb8d196c131c6403e9f745d398643b0fa42fc9292c374635a4f2009d4953f2"
+  },
+  "https://fonts.gstatic.com/s/archivonarrow/v35/tss0ApVBdCYD5Q7hcxTE1ArZ0bbwiXxw2d8o.woff2": {
+   "fetched": "2026-12-07T05:09:18Z",
+   "file": "web/fonts.gstatic.com/s/archivonarrow/v35/tss0ApVBdCYD5Q7hcxTE1ArZ0bbwiXxw2d8o.woff2",
+   "sha256": "728b32e94fd137eca605f80d3c34adeaeef0d312425c7a5a1ff743407b2d78f9"
+  },
+  "https://fonts.gstatic.com/s/bangers/v25/FeVQS0BTqb0h60ACH55Q2J5hm24.woff2": {
+   "fetched": "2026-12-07T05:09:18Z",
+   "file": "web/fonts.gstatic.com/s/bangers/v25/FeVQS0BTqb0h60ACH55Q2J5hm24.woff2",
+   "sha256": "d37507cc3862404b3f67db10e94e6e2036052a40fc16ab559c7201edf4a77da4"
+  },
+  "https://fonts.gstatic.com/s/bangers/v25/FeVQS0BTqb0h60ACH5BQ2J5hm25mww.woff2": {
+   "fetched": "2026-12-07T05:09:18Z",
+   "file": "web/fonts.gstatic.com/s/bangers/v25/FeVQS0BTqb0h60ACH5BQ2J5hm25mww.woff2",
+   "sha256": "532d54b2854cf8692dfedfcbb85064e7b6da4f2b26814a34eec028a68576df93"
+  },
+  "https://fonts.gstatic.com/s/bangers/v25/FeVQS0BTqb0h60ACH5FQ2J5hm25mww.woff2": {
+   "fetched": "2026-12-07T05:09:18Z",
+   "file": "web/fonts.gstatic.com/s/bangers/v25/FeVQS0BTqb0h60ACH5FQ2J5hm25mww.woff2",
+   "sha256": "e48eed639ae4e9f452a3a431618961ad7a4b70913da576977573b8fc4e2ea88a"
+  }
+ }
+}
