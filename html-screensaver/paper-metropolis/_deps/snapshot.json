@@ -1,0 +1,34 @@
+{
+ "web": {
+  "https://fonts.googleapis.com/css2?family=Limelight&family=Josefin+Sans:wght@400;600&display=swap": {
+   "fetched": "2026-12-07T04:35:16Z",
+   "file": "web/fonts.googleapis.com/css2-10d5342d.css",
+   "sha256": "833ed4272673d0ad30910750b9f17ea7b8395c9f714b0881f5b98fe629f3c89d"
+  },
+  "https://fonts.gstatic.com/s/josefinsans/v34/Qw3aZQNVED7rKGKxtqIqX5EUA3x4Vn8siqM7.woff2": {
+   "fetched": "2026-12-07T04:35:15Z",
+   "file": "web/fonts.gstatic.com/s/josefinsans/v34/Qw3aZQNVED7rKGKxtqIqX5EUA3x4Vn8siqM7.woff2",
+   "sha256": "dd2634ce1c107e2453f0b38e90010d5c23d1fc53caedddbbfc46254d93e97ca7"
+  },
+  "https://fonts.gstatic.com/s/josefinsans/v34/Qw3aZQNVED7rKGKxtqIqX5EUAnx4Vn8siqM7.woff2": {
+   "fetched": "2026-12-07T04:35:15Z",
+   "file": "web/fonts.gstatic.com/s/josefinsans/v34/Qw3aZQNVED7rKGKxtqIqX5EUAnx4Vn8siqM7.woff2",
+   "sha256": "1be9774dba03f8520b517a65a038280fd0a0f6eb50981ea693150b3d2f49bf80"
+  },
+  "https://fonts.gstatic.com/s/josefinsans/v34/Qw3aZQNVED7rKGKxtqIqX5EUDXx4Vn8sig.woff2": {
+   "fetched": "2026-12-07T04:35:15Z",
+   "file": "web/fonts.gstatic.com/s/josefinsans/v34/Qw3aZQNVED7rKGKxtqIqX5EUDXx4Vn8sig.woff2",
+   "sha256": "444f5c461acc0dd1f5c4636c7e27c976a08ca62818717855bbe709b3ae04d086"
+  },
+  "https://fonts.gstatic.com/s/limelight/v21/XLYkIZL7aopJVbZJHDuoNOlHjHUmTUFt.woff2": {
+   "fetched": "2026-12-07T04:35:15Z",
+   "file": "web/fonts.gstatic.com/s/limelight/v21/XLYkIZL7aopJVbZJHDuoNOlHjHUmTUFt.woff2",
+   "sha256": "acb65ab843454786e46c6e19b52b50783abcfe0f115d0b752fee24daa503cce6"
+  },
+  "https://fonts.gstatic.com/s/limelight/v21/XLYkIZL7aopJVbZJHDuoOulHjHUmTQ.woff2": {
+   "fetched": "2026-12-07T04:35:16Z",
+   "file": "web/fonts.gstatic.com/s/limelight/v21/XLYkIZL7aopJVbZJHDuoOulHjHUmTQ.woff2",
+   "sha256": "90a42567c2bb01f2b5da344c36bc2fa16279d983dbc271ba8d39e80ec4477c0f"
+  }
+ }
+}
