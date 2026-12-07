@@ -343,8 +343,9 @@ artefacts:
     source: html-screensaver/misprint-day/misprint-day.html
     tags:
     - screensaver
-    description: A pop-art city lives a day of weather in 60 seconds, printed with
-      CMYK plates drifting out of register.
+    description: Seven pop-art cities, from a harbour to a sunken city to a pop-up
+      book, each live a day of weather in 60 seconds, printed with CMYK plates drifting
+      out of register.
     created: '2026-12-07T16:00:55+11:00'
   northern-lights:
     title: Northern Lights

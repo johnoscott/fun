@@ -8,7 +8,7 @@ const ignored = new Set(['.git', '.DS_Store', '.idea', 'node_modules', 'ai', '__
 const categories = { 'html-screensaver': 'Screensavers', remotion: 'Animations', design: 'Design', 'write-ups': 'Write-ups', experiments: 'Experiments' };
 const descriptions = {
  'paper-metropolis': 'An origami, art deco New York skyline passes a day of weather in 60 seconds, visited by paper UFOs.',
- 'misprint-day': 'A pop-art city lives a day of weather in 60 seconds, printed with CMYK plates drifting out of register.',
+ 'misprint-day': 'Seven pop-art cities, from a harbour to a sunken city to a pop-up book, each live a day of weather in 60 seconds, printed with CMYK plates drifting out of register.',
  'crt-weather-pong': 'Pong on a black-and-white CRT, played through a full day of weather. The score is the clock.',
  'khamsin-attract-mode': 'A 198X desert-assault arcade cabinet left running in attract mode, with its own day, weather and high scores.',
  'phosphor-pasture': 'A green-phosphor countryside that passes the hours on an old monitor.',
