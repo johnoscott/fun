@@ -5,6 +5,7 @@ artefacts:
     title: Paper Metropolis
     kind: html
     unit: file
+    path: paper-metropolis.html
     source: html-screensaver/paper-metropolis/paper-metropolis.html
     tags:
     - screensaver
