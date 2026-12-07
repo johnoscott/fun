@@ -12,3 +12,640 @@ artefacts:
     description: An origami, art deco New York skyline passes a day of weather in
       60 seconds, visited by paper UFOs.
     created: '2026-12-07T15:34:59+11:00'
+  accounts-redesign-full:
+    title: Accounts Redesign — Full
+    kind: html
+    unit: file
+    path: accounts-redesign-full.html
+    source: design/accounts-redesign/accounts-redesign-full.html
+    tags:
+    - design
+    description: Three takes on an accounts and API keys screen, from the full design
+      to the simplest one that works.
+    created: '2026-10-23T22:18:00+11:00'
+  accounts-redesign-simpler:
+    title: Accounts Redesign — Simpler
+    kind: html
+    unit: file
+    path: accounts-redesign-simpler.html
+    source: design/accounts-redesign/accounts-redesign-simpler.html
+    tags:
+    - design
+    description: Three takes on an accounts and API keys screen, from the full design
+      to the simplest one that works.
+    created: '2026-10-23T22:18:00+11:00'
+  accounts-redesign-simplest:
+    title: Accounts Redesign — Simplest
+    kind: html
+    unit: file
+    path: accounts-redesign-simplest.html
+    source: design/accounts-redesign/accounts-redesign-simplest.html
+    tags:
+    - design
+    description: Three takes on an accounts and API keys screen, from the full design
+      to the simplest one that works.
+    created: '2026-10-23T22:18:00+11:00'
+  antigravity-smoke1:
+    title: Empty
+    kind: html
+    unit: file
+    path: empty.html
+    source: experiments/antigravity-smoke1/empty.html
+    tags:
+    - experiment
+    created: '2026-10-05T09:17:21+11:00'
+  antigravity-test2:
+    title: USS Antigravity - Starship Bridge Simulator
+    kind: html
+    unit: file
+    path: index.html
+    source: experiments/antigravity-test2/static/index.html
+    tags:
+    - experiment
+    created: '2026-10-05T09:17:21+11:00'
+  blazing-peak-calendar-modern:
+    title: Calendar · modern
+    kind: html
+    unit: file
+    path: calendar-modern.html
+    source: experiments/blazing-peak/artifacts/calendar-modern.html
+    tags:
+    - experiment
+    created: '2026-10-05T09:17:21+11:00'
+  blazing-peak-calendar:
+    title: Tear-off Calendar
+    kind: html
+    unit: file
+    path: calendar.html
+    source: experiments/blazing-peak/artifacts/calendar.html
+    tags:
+    - experiment
+    created: '2026-10-05T09:17:21+11:00'
+  bright-anchor:
+    title: Prime Finder - Algorithm Comparison
+    kind: html
+    unit: file
+    path: index.html
+    source: experiments/bright-anchor/templates/index.html
+    tags:
+    - experiment
+    created: '2026-10-05T09:17:21+11:00'
+  claude-test2:
+    title: frontend
+    kind: html
+    unit: file
+    path: index.html
+    source: experiments/claude-test2/frontend/index.html
+    tags:
+    - experiment
+    created: '2026-10-05T09:17:21+11:00'
+  container1:
+    title: Todo List
+    kind: html
+    unit: file
+    path: index.html
+    source: experiments/container1/templates/index.html
+    tags:
+    - experiment
+    created: '2026-10-05T09:17:21+11:00'
+  dark-matrix-flowchart:
+    title: Flowchart Diagram
+    kind: html
+    unit: file
+    path: flowchart.html
+    source: experiments/dark-matrix/flowchart.html
+    tags:
+    - experiment
+    created: '2026-10-05T09:17:21+11:00'
+  hollow-anchor-force-directed-graph:
+    title: Force-Directed Graph Visualization
+    kind: html
+    unit: file
+    path: force-directed-graph.html
+    source: experiments/hollow-anchor/artifacts/force-directed-graph.html
+    tags:
+    - experiment
+    created: '2026-10-05T09:17:21+11:00'
+  hollow-anchor-voronoi:
+    title: Voronoi
+    kind: html
+    unit: file
+    path: voronoi.html
+    source: experiments/hollow-anchor/voronoi.html
+    tags:
+    - experiment
+    created: '2026-10-05T09:17:21+11:00'
+  quantum-vault:
+    title: Quantum Earth Vault - 3D Spherical Simulator
+    kind: html
+    unit: file
+    path: index.html
+    source: experiments/quantum-vault/templates/index.html
+    tags:
+    - experiment
+    created: '2026-10-05T09:17:21+11:00'
+  solar-bridge-calendar:
+    title: Tear-Away Calendar
+    kind: html
+    unit: file
+    path: calendar.html
+    source: experiments/solar-bridge/.deck/artifacts/calendar.html
+    tags:
+    - experiment
+    created: '2026-10-05T09:17:21+11:00'
+  solar-bridge-egg-timer:
+    title: Animated Egg Timer
+    kind: html
+    unit: file
+    path: egg-timer.html
+    source: experiments/solar-bridge/.deck/artifacts/egg-timer.html
+    tags:
+    - experiment
+    created: '2026-10-05T09:17:21+11:00'
+  ultra-haven-calendar:
+    title: Tear-Off Calendar (ultra-haven-calendar)
+    kind: html
+    unit: file
+    path: calendar.html
+    source: experiments/ultra-haven/.deck/artifacts/calendar.html
+    tags:
+    - experiment
+    created: '2026-10-05T09:17:21+11:00'
+  violet-stack-calendar:
+    title: Tear-Off Calendar (violet-stack-calendar)
+    kind: html
+    unit: file
+    path: calendar.html
+    source: experiments/violet-stack/.deck/artifacts/calendar.html
+    tags:
+    - experiment
+    created: '2026-10-05T09:17:21+11:00'
+  warp-wave-cyber-rain-styles:
+    title: Cyber Rain · Styles
+    kind: html
+    unit: file
+    path: cyber-rain-styles.html
+    source: experiments/warp-wave/cyber-rain-styles.html
+    tags:
+    - experiment
+    description: Digital rain falling down the screen, in a choice of styles.
+    created: '2026-10-05T09:17:21+11:00'
+  warp-wave-cyber-rain:
+    title: Cyber Rain
+    kind: html
+    unit: file
+    path: cyber-rain.html
+    source: experiments/warp-wave/cyber-rain.html
+    tags:
+    - experiment
+    description: Digital rain falling down the screen, in a choice of styles.
+    created: '2026-10-05T09:17:21+11:00'
+  aquarium-v1:
+    title: Pelagic · Aquarium v1
+    kind: html
+    unit: file
+    path: aquarium-v1.html
+    source: html-screensaver/aquarium/aquarium-v1.html
+    tags:
+    - screensaver
+    description: Schools of fish, grazing turtles, glowing caves, and a sleeping shipwreck.
+      An ocean day in sixty seconds.
+    created: '2026-10-07T13:06:37+11:00'
+  aquarium-v2:
+    title: Pelagic · Aquarium v2
+    kind: html
+    unit: file
+    path: aquarium-v2.html
+    source: html-screensaver/aquarium/aquarium-v2.html
+    tags:
+    - screensaver
+    description: Schools of fish, grazing turtles, glowing caves, and a sleeping shipwreck.
+      An ocean day in sixty seconds.
+    created: '2026-10-08T12:29:31+11:00'
+  cmatrix:
+    title: cmatrix
+    kind: html
+    unit: file
+    path: cmatrix.html
+    source: html-screensaver/cmatrix/cmatrix.html
+    tags:
+    - screensaver
+    description: The terminal classic of falling green code, ported from its C source.
+    created: '2026-10-21T21:17:33+11:00'
+  crt-weather-pong:
+    title: CRT Weather Pong — A 24-Hour Day Every 60 Seconds
+    kind: html
+    unit: file
+    path: crt-weather-pong.html
+    source: html-screensaver/crt-weather-pong/crt-weather-pong.html
+    tags:
+    - screensaver
+    description: Pong on a black-and-white CRT, played through a full day of weather.
+      The score is the clock.
+    created: '2026-11-11T17:09:37+11:00'
+  dna-screensaver-v1:
+    title: Ethereal DNA - 60s Journey of Life (dna-screensaver-v1)
+    kind: html
+    unit: file
+    path: dna-screensaver-v1.html
+    source: html-screensaver/dna-screensaver/dna-screensaver-v1.html
+    tags:
+    - screensaver
+    description: A twisting double helix, rendered in glowing colour.
+    created: '2026-10-05T09:17:21+11:00'
+  dna-screensaver-v2:
+    title: Ethereal DNA - 60s Journey of Life (dna-screensaver-v2)
+    kind: html
+    unit: file
+    path: dna-screensaver-v2.html
+    source: html-screensaver/dna-screensaver/dna-screensaver-v2.html
+    tags:
+    - screensaver
+    description: A twisting double helix, rendered in glowing colour.
+    created: '2026-10-05T09:17:21+11:00'
+  evolution-screensaver-zoom-track:
+    title: Four Billion Years — a life screensaver (evolution-screensaver-zoom-track)
+    kind: html
+    unit: file
+    path: evolution-screensaver-zoom-track.html
+    source: html-screensaver/evolution-screensaver/evolution-screensaver-zoom-track.html
+    tags:
+    - screensaver
+    description: Watch a miniature ecosystem find its own way.
+    created: '2026-10-05T09:17:21+11:00'
+  evolution-screensaver:
+    title: Four Billion Years — a life screensaver (evolution-screensaver)
+    kind: html
+    unit: file
+    path: evolution-screensaver.html
+    source: html-screensaver/evolution-screensaver/evolution-screensaver.html
+    tags:
+    - screensaver
+    description: Watch a miniature ecosystem find its own way.
+    created: '2026-10-05T09:17:21+11:00'
+  fuji-screensaver:
+    title: 富士の24時 - Mt. Fuji 24-Hour Screensaver
+    kind: html
+    unit: file
+    path: fuji-screensaver.html
+    source: html-screensaver/fuji-screensaver/fuji-screensaver.html
+    tags:
+    - screensaver
+    description: Twenty-four hours of weather and light over Mt. Fuji. Made with Grok.
+    created: '2026-10-23T22:18:00+11:00'
+  khamsin-attract-mode:
+    title: Khamsin Attract Mode
+    kind: html
+    unit: file
+    path: khamsin-attract-mode.html
+    source: html-screensaver/khamsin-attract-mode/khamsin-attract-mode.html
+    tags:
+    - screensaver
+    description: A 198X desert-assault arcade cabinet left running in attract mode,
+      with its own day, weather and high scores.
+    created: '2026-10-23T22:18:00+11:00'
+  lawnmower-screensaver:
+    title: Mow — isometric lawnmower screensaver
+    kind: html
+    unit: file
+    path: lawnmower-screensaver.html
+    source: html-screensaver/lawnmower-screensaver/lawnmower-screensaver.html
+    tags:
+    - screensaver
+    description: The quiet satisfaction of a perfectly cut lawn.
+    created: '2026-10-05T09:17:21+11:00'
+  lemonade-stand-screensaver:
+    title: Lemonade Stand Screensaver
+    kind: html
+    unit: file
+    path: lemonade-stand-screensaver.html
+    source: html-screensaver/lemonade-stand-screensaver/lemonade-stand-screensaver.html
+    tags:
+    - screensaver
+    description: A sunny sixty-second loop at a neighbourhood lemonade stand. Made
+      with Grok.
+    created: '2026-10-23T22:18:00+11:00'
+  mandelbrot-screensaver:
+    title: Mandelbrot Voyage
+    kind: html
+    unit: file
+    path: mandelbrot-screensaver.html
+    source: html-screensaver/mandelbrot-screensaver/mandelbrot-screensaver.html
+    tags:
+    - screensaver
+    description: A journey into the endlessly intricate fractal landscape.
+    created: '2026-10-05T09:17:21+11:00'
+  misprint-day:
+    title: Misprint Day
+    kind: html
+    unit: file
+    path: misprint-day.html
+    source: html-screensaver/misprint-day/misprint-day.html
+    tags:
+    - screensaver
+    description: A pop-art city lives a day of weather in 60 seconds, printed with
+      CMYK plates drifting out of register.
+    created: '2026-12-07T16:00:55+11:00'
+  northern-lights:
+    title: Northern Lights
+    kind: html
+    unit: file
+    path: northern-lights.html
+    source: html-screensaver/northern-lights/northern-lights.html
+    tags:
+    - screensaver
+    description: Slow curtains of light across a midnight sky.
+    created: '2026-10-05T09:17:21+11:00'
+  one-minute-of-light-v1-four-chapters:
+    title: One Minute of Light (one-minute-of-light-v1-four-chapters)
+    kind: html
+    unit: file
+    path: one-minute-of-light-v1-four-chapters.html
+    source: html-screensaver/one-minute-of-light/one-minute-of-light-v1-four-chapters.html
+    tags:
+    - screensaver
+    description: 'A real-time film in chapters: GPU particles, raymarched matter and
+      fluid flow, scored live by a WebAudio synth.'
+    created: '2026-10-23T22:18:00+11:00'
+  one-minute-of-light-v2-titles-and-credits:
+    title: One Minute of Light (one-minute-of-light-v2-titles-and-credits)
+    kind: html
+    unit: file
+    path: one-minute-of-light-v2-titles-and-credits.html
+    source: html-screensaver/one-minute-of-light/one-minute-of-light-v2-titles-and-credits.html
+    tags:
+    - screensaver
+    description: 'A real-time film in chapters: GPU particles, raymarched matter and
+      fluid flow, scored live by a WebAudio synth.'
+    created: '2026-10-23T22:18:00+11:00'
+  one-minute-of-light-v3-five-chapters:
+    title: One Minute of Light (one-minute-of-light-v3-five-chapters)
+    kind: html
+    unit: file
+    path: one-minute-of-light-v3-five-chapters.html
+    source: html-screensaver/one-minute-of-light/one-minute-of-light-v3-five-chapters.html
+    tags:
+    - screensaver
+    description: 'A real-time film in chapters: GPU particles, raymarched matter and
+      fluid flow, scored live by a WebAudio synth.'
+    created: '2026-10-23T22:18:00+11:00'
+  thirty-seconds-of-light:
+    title: Thirty Seconds of Light
+    kind: html
+    unit: file
+    path: thirty-seconds-of-light.html
+    source: html-screensaver/one-minute-of-light/thirty-seconds-of-light.html
+    tags:
+    - screensaver
+    description: 'A real-time film in chapters: GPU particles, raymarched matter and
+      fluid flow, scored live by a WebAudio synth.'
+    created: '2026-10-23T22:18:00+11:00'
+  origami-drive:
+    title: Origami Drive
+    kind: html
+    unit: file
+    path: origami-drive.html
+    source: html-screensaver/origami-drive/origami-drive.html
+    tags:
+    - screensaver
+    description: Take a drive through a world folded from paper.
+    created: '2026-10-05T09:17:21+11:00'
+  origami-fps-v1:
+    title: Paper Front
+    kind: html
+    unit: file
+    path: origami-fps-v1.html
+    source: html-screensaver/origami-fps/origami-fps-v1.html
+    tags:
+    - screensaver
+    description: Explore a playful paper world from the first person.
+    created: '2026-10-05T08:52:46+11:00'
+  origami-fps-v2:
+    title: Paper Front v2
+    kind: html
+    unit: file
+    path: origami-fps-v2.html
+    source: html-screensaver/origami-fps/origami-fps-v2.html
+    tags:
+    - screensaver
+    description: Explore a playful paper world from the first person.
+    created: '2026-10-05T08:52:46+11:00'
+  origami-fps-v3:
+    title: Paper Front v3
+    kind: html
+    unit: file
+    path: origami-fps-v3.html
+    source: html-screensaver/origami-fps/origami-fps-v3.html
+    tags:
+    - screensaver
+    description: Explore a playful paper world from the first person.
+    created: '2026-10-05T08:52:46+11:00'
+  origami-fps-v4:
+    title: Paper Front v4
+    kind: html
+    unit: file
+    path: origami-fps-v4.html
+    source: html-screensaver/origami-fps/origami-fps-v4.html
+    tags:
+    - screensaver
+    description: Explore a playful paper world from the first person.
+    created: '2026-10-05T08:52:46+11:00'
+  origami-fps-v5:
+    title: Paper Front v5
+    kind: html
+    unit: file
+    path: origami-fps-v5.html
+    source: html-screensaver/origami-fps/origami-fps-v5.html
+    tags:
+    - screensaver
+    description: Explore a playful paper world from the first person.
+    created: '2026-10-05T08:52:46+11:00'
+  origami-fps-v6:
+    title: Paper Front v6
+    kind: html
+    unit: file
+    path: origami-fps-v6.html
+    source: html-screensaver/origami-fps/origami-fps-v6.html
+    tags:
+    - screensaver
+    description: Explore a playful paper world from the first person.
+    created: '2026-10-05T08:52:46+11:00'
+  paper-savanna-pov:
+    title: Paper Savanna POV
+    kind: html
+    unit: file
+    path: paper-savanna-pov.html
+    source: html-screensaver/paper-savanna-pov/paper-savanna-pov.html
+    tags:
+    - screensaver
+    description: Fly low over the folded-paper savanna in first person, through a
+      day of sun, moon and storms in sixty seconds.
+    created: '2026-10-21T21:52:49+11:00'
+  paper-savanna-rainbow:
+    title: Paper Savanna Rainbow — Sixty Seconds in the Savanna
+    kind: html
+    unit: file
+    path: paper-savanna-rainbow.html
+    source: html-screensaver/paper-savanna-rainbow/paper-savanna-rainbow.html
+    tags:
+    - screensaver
+    description: 'A folded-paper savanna day: dawn mist, a monsoon storm, a rainbow,
+      and moonrise in sixty looping seconds.'
+    created: '2026-10-22T14:36:01+11:00'
+  paper-savanna:
+    title: Paper Savanna
+    kind: html
+    unit: file
+    path: paper-savanna.html
+    source: html-screensaver/paper-savanna/paper-savanna.html
+    tags:
+    - screensaver
+    description: An origami flyover of the African savanna. Sun, moon and weather
+      over a day in sixty seconds.
+    created: '2026-10-21T21:43:06+11:00'
+  phosphor-pasture:
+    title: Phosphor Pasture
+    kind: html
+    unit: file
+    path: phosphor-pasture.html
+    source: html-screensaver/phosphor-pasture/phosphor-pasture.html
+    tags:
+    - screensaver
+    description: A green-phosphor countryside that passes the hours on an old monitor.
+    created: '2026-10-23T22:18:00+11:00'
+  retro-80s-video-games-screensaver:
+    title: Retro Arcade Screensaver
+    kind: html
+    unit: file
+    path: retro-80s-video-games-screensaver.html
+    source: html-screensaver/retro-80s-video-games-screensaver/retro-80s-video-games-screensaver.html
+    tags:
+    - screensaver
+    description: An arcade time capsule of pixels, colour, and motion.
+    created: '2026-10-05T09:17:21+11:00'
+  space-news-billboards:
+    title: Space News Ride
+    kind: html
+    unit: file
+    path: space-news-billboards.html
+    source: html-screensaver/space-news-billboards/space-news-billboards.html
+    tags:
+    - screensaver
+    description: A little window into the universe.
+    created: '2026-10-05T09:17:21+11:00'
+  spirograph-v1:
+    title: Spirograph Screensaver (spirograph-v1)
+    kind: html
+    unit: file
+    path: spirograph-v1.html
+    source: html-screensaver/spirograph/spirograph-v1.html
+    tags:
+    - screensaver
+    description: Loops within loops. A familiar toy with endless possibilities.
+    created: '2026-10-05T09:17:21+11:00'
+  spirograph-v2:
+    title: Spirograph Screensaver (spirograph-v2)
+    kind: html
+    unit: file
+    path: spirograph-v2.html
+    source: html-screensaver/spirograph/spirograph-v2.html
+    tags:
+    - screensaver
+    description: Loops within loops. A familiar toy with endless possibilities.
+    created: '2026-10-05T09:17:21+11:00'
+  sputnik-ground-track:
+    title: Sputnik 1 — Orbit & Ground Track
+    kind: html
+    unit: file
+    path: sputnik-ground-track.html
+    source: html-screensaver/sputnik-ground-track/sputnik-ground-track.html
+    tags:
+    - screensaver
+    description: Follow an orbit around the blue planet.
+    created: '2026-10-05T09:17:21+11:00'
+  swiss-station-clock:
+    title: Bahnhofsuhr — 24 Stunden in 60 Sekunden
+    kind: html
+    unit: file
+    path: swiss-station-clock.html
+    source: html-screensaver/swiss-station-clock/swiss-station-clock.html
+    tags:
+    - screensaver
+    description: A beautifully precise moment of stillness.
+    created: '2026-10-05T09:17:21+11:00'
+  vector-combat-screensaver:
+    title: VECTOR COMBAT — attract mode
+    kind: html
+    unit: file
+    path: vector-combat-screensaver.html
+    source: html-screensaver/vector-combat-screensaver/vector-combat-screensaver.html
+    tags:
+    - screensaver
+    description: Neon vectors and an old-school arcade atmosphere.
+    created: '2026-10-05T09:17:21+11:00'
+  agent-pop:
+    title: Agent Pop
+    kind: html
+    unit: file
+    path: agent-pop.html
+    source: remotion/agent-pop/agent-pop.html
+    tags:
+    - animation
+    description: A title card that springs in letter by letter over pulsing rings.
+      Made with Remotion.
+    created: '2026-11-12T13:43:31+11:00'
+  bar-chart:
+    title: Animated Bar Chart
+    kind: html
+    unit: file
+    path: bar-chart.html
+    source: remotion/bar-chart/bar-chart.html
+    tags:
+    - animation
+    description: Five bars grow into place with springy easing and counting labels.
+      Made with Remotion.
+    created: '2026-11-12T13:43:31+11:00'
+  countdown:
+    title: Countdown
+    kind: html
+    unit: file
+    path: countdown.html
+    source: remotion/countdown/countdown.html
+    tags:
+    - animation
+    description: Five to one, each number arriving a different way, then a burst of
+      Go! Made with Remotion.
+    created: '2026-11-12T13:43:31+11:00'
+  chat-surface-streamline:
+    title: 337 — Chat Surface Streamline
+    kind: html
+    unit: file
+    path: chat-surface-streamline.html
+    source: write-ups/chat-surface-streamline/chat-surface-streamline.html
+    tags:
+    - write-up
+    description: How an overnight autonomous loop rebuilt a chat surface one measured
+      rung at a time.
+    created: '2026-10-23T22:18:00+11:00'
+  claude-model-sheet:
+    title: Claude Model Sheet
+    kind: html
+    unit: file
+    path: claude-model-sheet.html
+    source: write-ups/claude-model-sheet/claude-model-sheet.html
+    tags:
+    - write-up
+    description: 'The Claude lineup on one page: model IDs, context, prices and request
+      parameters that changed.'
+    created: '2026-10-23T22:18:00+11:00'
+  is-brim-the-same-as-s-4hana:
+    title: Is BRIM the Same as S/4HANA?
+    kind: html
+    unit: file
+    path: is-brim-the-same-as-s-4hana.html
+    source: write-ups/is-brim-the-same-as-s-4hana/is-brim-the-same-as-s-4hana.html
+    tags:
+    - write-up
+    description: SAP BRIM and S/4HANA are neither the same nor nested. A diagram of
+      where the tables sit.
+    created: '2026-10-23T22:18:00+11:00'
