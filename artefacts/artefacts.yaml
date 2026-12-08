@@ -672,3 +672,8 @@ artefacts:
     - game
     description: Retro Pong against the computer in an arena that gains a side at
       a time, square to dodecagon, then shrinks back to a triangle.
+  rose-day:
+    title: A rose's day, in 60 seconds
+    source: html-screensaver/rose-day/rose-day.html
+    kind: html
+    created: '2026-12-09T08:50:22+11:00'
