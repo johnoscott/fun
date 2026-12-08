@@ -661,3 +661,14 @@ artefacts:
     - screensaver
     description: A folded-paper diorama that tours deco Manhattan, Cappadocia, Venice
       and a drowned city, a day of weather in each minute, visited by paper UFOs.
+  paper-metropolis-v3-black-paper:
+    title: Paper Metropolis
+    source: html-screensaver/paper-metropolis/paper-metropolis-v3-black-paper.html
+    kind: html
+    unit: file
+    path: paper-metropolis-v3-black-paper.html
+    created: '2026-12-08T12:22:43+11:00'
+    tags:
+    - screensaver
+    description: The Paper Metropolis tour of Manhattan, Cappadocia, Venice and a
+      drowned city, folded from black card with foil on every fold.
