@@ -1,0 +1,49 @@
+{
+ "web": {
+  "https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap": {
+   "fetched": "2026-12-08T20:28:07Z",
+   "file": "web/fonts.googleapis.com/css2-4c12b9ca.css",
+   "sha256": "469c03853c1cfd4c4ce88150e3fdd18e9b39e6c25250488aea6def027b07304e"
+  },
+  "https://fonts.gstatic.com/s/pressstart2p/v16/e3t4euO8T-267oIAQAu6jDQyK3nRivNm4I81PZQ.woff2": {
+   "fetched": "2026-12-08T20:28:06Z",
+   "file": "web/fonts.gstatic.com/s/pressstart2p/v16/e3t4euO8T-267oIAQAu6jDQyK3nRivNm4I81PZQ.woff2",
+   "sha256": "3d05f28995376b8282c084d6b115979a5503c1f1416fa57e7037d66ee787e91b"
+  },
+  "https://fonts.gstatic.com/s/pressstart2p/v16/e3t4euO8T-267oIAQAu6jDQyK3nVivNm4I81.woff2": {
+   "fetched": "2026-12-08T20:28:07Z",
+   "file": "web/fonts.gstatic.com/s/pressstart2p/v16/e3t4euO8T-267oIAQAu6jDQyK3nVivNm4I81.woff2",
+   "sha256": "42144b97bd2942ea606e5d880684eae0f7be5c804bdd57b1faac5a8d7699ae6e"
+  },
+  "https://fonts.gstatic.com/s/pressstart2p/v16/e3t4euO8T-267oIAQAu6jDQyK3nWivNm4I81PZQ.woff2": {
+   "fetched": "2026-12-08T20:28:07Z",
+   "file": "web/fonts.gstatic.com/s/pressstart2p/v16/e3t4euO8T-267oIAQAu6jDQyK3nWivNm4I81PZQ.woff2",
+   "sha256": "72b641c5c922703e49f53c86277c12e763b6772d250b84fce5a60affbbd8fd96"
+  },
+  "https://fonts.gstatic.com/s/pressstart2p/v16/e3t4euO8T-267oIAQAu6jDQyK3nYivNm4I81PZQ.woff2": {
+   "fetched": "2026-12-08T20:28:06Z",
+   "file": "web/fonts.gstatic.com/s/pressstart2p/v16/e3t4euO8T-267oIAQAu6jDQyK3nYivNm4I81PZQ.woff2",
+   "sha256": "5b109787a8340d7601ac9862c460c26203482b8080b2b091bbbdb1134abcd2fc"
+  },
+  "https://fonts.gstatic.com/s/pressstart2p/v16/e3t4euO8T-267oIAQAu6jDQyK3nbivNm4I81PZQ.woff2": {
+   "fetched": "2026-12-08T20:28:07Z",
+   "file": "web/fonts.gstatic.com/s/pressstart2p/v16/e3t4euO8T-267oIAQAu6jDQyK3nbivNm4I81PZQ.woff2",
+   "sha256": "3e1ea894dba11389007b78e4f6ce1a1c70542fe66cda38f7de48deff0d89c372"
+  },
+  "https://fonts.gstatic.com/s/vt323/v18/pxiKyp0ihIEF2isQFJXUdVNFKPY.woff2": {
+   "fetched": "2026-12-08T20:28:07Z",
+   "file": "web/fonts.gstatic.com/s/vt323/v18/pxiKyp0ihIEF2isQFJXUdVNFKPY.woff2",
+   "sha256": "0ee3d783a89f050280fb48f7fec8602c6922da1716856f75089e4c77d61de9c7"
+  },
+  "https://fonts.gstatic.com/s/vt323/v18/pxiKyp0ihIEF2isRFJXUdVNFKPY.woff2": {
+   "fetched": "2026-12-08T20:28:07Z",
+   "file": "web/fonts.gstatic.com/s/vt323/v18/pxiKyp0ihIEF2isRFJXUdVNFKPY.woff2",
+   "sha256": "dcbaf698a44537496c6d2774f775af8b6f382d9f1773f1b408bd01fe515ae8bc"
+  },
+  "https://fonts.gstatic.com/s/vt323/v18/pxiKyp0ihIEF2isfFJXUdVNF.woff2": {
+   "fetched": "2026-12-08T20:28:07Z",
+   "file": "web/fonts.gstatic.com/s/vt323/v18/pxiKyp0ihIEF2isfFJXUdVNF.woff2",
+   "sha256": "043a60145af2ddbcd0a6452625cb0bfc4e18b222c76dcd1d4a0106715472faba"
+  }
+ }
+}
