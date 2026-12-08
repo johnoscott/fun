@@ -654,6 +654,8 @@ artefacts:
     title: Paper Metropolis
     source: html-screensaver/paper-metropolis/paper-metropolis-v2.html
     kind: html
+    unit: file
+    path: paper-metropolis-v2.html
     created: '2026-12-08T12:22:43+11:00'
     tags:
     - screensaver
