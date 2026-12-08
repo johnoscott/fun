@@ -2,6 +2,12 @@
 
 All notable changes to **Paper Metropolis** are documented here. Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## 2026-12-08 (black paper)
+
+### Added
+
+- `paper-metropolis-v3-black-paper.html`: A dark edition of v2, folded from black and charcoal card. Every fold and edge carries a thin foil line (gold in Manhattan and Venice, copper in Cappadocia, verdigris in the Drowned City), and the folds catch more light than before. The sky stays dark all day, slate at noon and ember at dusk, and the sun and moon glow like holes cut in the paper. Clouds are dark card, fog is smoke, snow settles as chalk, rain and snow are pale pencil marks, and the page turn shows the black back of the card. The places, visitors, weather and keys are as in v2.
+
 ## 2026-12-08
 
 ### Added
