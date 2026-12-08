@@ -665,6 +665,8 @@ artefacts:
     title: Polypong
     source: games/polypong/polypong.html
     kind: html
+    unit: file
+    path: polypong.html
     created: '2026-12-09T07:28:00+11:00'
     tags:
     - game
