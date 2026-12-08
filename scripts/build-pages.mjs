@@ -5,8 +5,9 @@ import { execFileSync } from 'node:child_process';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const out = join(root, '_site');
 const ignored = new Set(['.git', '.DS_Store', '.idea', 'node_modules', 'ai', '__pycache__']);
-const categories = { 'html-screensaver': 'Screensavers', remotion: 'Animations', design: 'Design', 'write-ups': 'Write-ups', experiments: 'Experiments' };
+const categories = { 'html-screensaver': 'Screensavers', remotion: 'Animations', games: 'Games', design: 'Design', 'write-ups': 'Write-ups', experiments: 'Experiments' };
 const descriptions = {
+ polypong: 'Retro Pong against the computer in an arena that gains a side at a time, square to dodecagon, then shrinks back to a triangle.',
  'paper-metropolis': 'A folded-paper diorama that tours deco Manhattan, Cappadocia, Venice and a drowned city, a day of weather in each minute, visited by paper UFOs.',
  'misprint-day': 'Seven pop-art cities, from a harbour to a sunken city to a pop-up book, each live a day of weather in 60 seconds, printed with CMYK plates drifting out of register.',
  'crt-weather-pong': 'Pong on a black-and-white CRT, played through a full day of weather. The score is the clock.',

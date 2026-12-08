@@ -10,7 +10,7 @@ The gallery is published automatically on every push to `main` by
 [Publish artefact gallery](.github/workflows/pages.yml). It can also be run manually
 from the Actions tab. The repository's Pages publishing source is **GitHub Actions**.
 
-The build discovers HTML artefacts in `html-screensaver/`, `remotion/`, `design/`, `write-ups/` and `experiments/`, groups
+The build discovers HTML artefacts in `html-screensaver/`, `remotion/`, `games/`, `design/`, `write-ups/` and `experiments/`, groups
 versions into project cards with an edition picker, and copies the artefacts and their supporting files.
 New HTML files appear automatically. Experiments with server templates or missing
 assets link to their source instead of offering a broken launch button.
@@ -59,7 +59,7 @@ npm run thumbnails -- --out /tmp/shots                # write somewhere else to 
 
 How capturing works (`scripts/capture-thumbnails.mjs`):
 
-- It covers `html-screensaver/`, `remotion/` and `experiments/`, using the same playability rules as the build.
+- It covers `html-screensaver/`, `remotion/`, `games/` and `experiments/`, using the same playability rules as the build.
   Design and write-up cards keep their generated artwork.
 - It serves the repository on a temporary local port and opens each page in headless Chrome with the
   real GPU (Metal) so WebGL renders.
@@ -128,6 +128,14 @@ sample as an MP4 instead, run `npm install` and `npm run render` inside its fold
 | agent-pop | [agent-pop.html](remotion/agent-pop/agent-pop.html) ([changelog](remotion/agent-pop/CHANGELOG.md)) |
 | bar-chart | [bar-chart.html](remotion/bar-chart/bar-chart.html) ([changelog](remotion/bar-chart/CHANGELOG.md)) |
 | countdown | [countdown.html](remotion/countdown/countdown.html) ([changelog](remotion/countdown/CHANGELOG.md)) |
+
+## `games/`
+
+Playable games.
+
+| Project | Files |
+|---|---|
+| polypong | [polypong.html](games/polypong/polypong.html) ([changelog](games/polypong/CHANGELOG.md)) |
 
 ## `design/`
 

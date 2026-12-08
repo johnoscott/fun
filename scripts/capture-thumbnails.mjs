@@ -54,7 +54,7 @@ async function playable(file) {
  return true;
 }
 let targets = [];
-for (const category of ['html-screensaver', 'remotion', 'experiments'])
+for (const category of ['html-screensaver', 'remotion', 'games', 'experiments'])
  for (const file of await walk(join(root, category))) {
   const path = relative(root, file).split('\\').join('/');
   if (!skip.includes(path) && (!args.only || path.includes(args.only)) && await playable(file)) targets.push(path);

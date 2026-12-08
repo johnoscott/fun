@@ -5,7 +5,7 @@ Guidance for Claude Code in this repository. Read `README.md` for the full layou
 ## What this is
 
 This is a public repo of self-contained single-file HTML artefacts in `html-screensaver/`, `remotion/`,
-`design/`, `write-ups/` and `experiments/`. Each one is published to a GitHub Pages gallery.
+`games/`, `design/`, `write-ups/` and `experiments/`. Each one is published to a GitHub Pages gallery.
 
 - **Pushing to `main` publishes.** The Pages workflow (`.github/workflows/pages.yml`) builds and
   deploys on every push. Confirm before pushing, and never commit client or internal work material.
