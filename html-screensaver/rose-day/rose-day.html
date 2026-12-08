@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A rose's day, in 60 seconds</title>
+<style>
+  html,body{margin:0;height:100%;overflow:hidden;background:#03050b;}
+  #scr{position:fixed;inset:0;margin:0;overflow:hidden;white-space:pre;
+       font-family:ui-monospace,Menlo,Consolas,"Courier New",monospace;color:#ccc;}
+  #scr .star{color:#dfe7ff}
+  #scr .sun{color:#ffd166;text-shadow:0 0 .7em #ffb703}
+  #scr .moon{color:#e9ecff;text-shadow:0 0 .5em #aab4ff}
+  #scr .cl{color:#c9d2de} #scr .cd{color:#7b8593}
+  #scr .rn{color:#8ec5ff} #scr .sn{color:#ffffff}
+  #scr .fg{color:rgba(225,232,240,.38)}
+  #scr .lt{color:#fff7c2;text-shadow:0 0 .6em #fff}
+  #scr .g{color:#7fbf5a} #scr .soil{color:#7a5a32}
+  #scr .stem{color:#4f9d4f} #scr .leaf{color:#5fbf5f} #scr .sep{color:#3c8a3c}
+  #scr .p0{color:#8e0f36} #scr .p1{color:#c01f4e} #scr .p2{color:#e0365f}
+  #scr .p3{color:#ff6b8d;text-shadow:0 0 .4em rgba(255,80,130,.4)}
+  #scr .p4{color:#ffd0dc;text-shadow:0 0 .5em rgba(255,120,160,.55)}
+  #flash{position:fixed;inset:0;background:#fff;opacity:0;pointer-events:none;transition:opacity .06s;}
+  #title{position:fixed;left:14px;top:12px;font:600 12px/1 ui-monospace,Menlo,Consolas,monospace;
+         color:rgba(255,255,255,.8);letter-spacing:.08em;text-transform:lowercase;text-shadow:0 1px 2px #000;}
+  #hud{position:fixed;left:14px;bottom:12px;padding:10px 12px;border-radius:10px;min-width:260px;
+       background:rgba(5,8,16,.58);color:#e8eef8;backdrop-filter:blur(6px);
+       font:12px/1.5 ui-monospace,Menlo,Consolas,monospace;}
+  #hud b{font-weight:700;color:#fff}
+  #bar{height:3px;margin-top:8px;background:rgba(255,255,255,.18);border-radius:2px;overflow:hidden}
+  #bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#ffb703,#ff6b8d)}
+  #hint{position:fixed;right:14px;bottom:12px;font:11px ui-monospace,Menlo,Consolas,monospace;
+        color:rgba(255,255,255,.6);transition:opacity 1.5s;text-shadow:0 1px 2px #000;}
+</style>
+</head>
+<body>
+<pre id="scr" aria-hidden="true"></pre>
+<div id="flash"></div>
+<div id="title">rosa · a day in 60 seconds</div>
+<div id="hud"><div id="l1"></div><div id="l2"></div><div id="bar"><i></i></div></div>
+<div id="hint">space pause · n next day · f full screen</div>
+<script>
+(() => {
+'use strict';
+
+// One simulated day lasts this many real seconds.
+const DAY = 60;
+
+const pre = document.getElementById('scr');
+const flashEl = document.getElementById('flash');
+const l1 = document.getElementById('l1');
+const l2 = document.getElementById('l2');
+const bar = document.querySelector('#bar i');
+
+const params = new URLSearchParams(location.search);
+const THUMB = params.has('thumbnail');            // publisher's snapshot: one still frame
+window.ARTEFACT_THUMBNAIL = THUMB;
+const forcedHour = params.has('hour') ? +params.get('hour') : (THUMB ? 13 : null);
+const forcedWeather = params.get('weather') || (THUMB ? 'partly' : null);
+const forcedDay = +(params.get('day') || 0);
+
+let clock = 0;                 // simulated real seconds since the start
+let running = !THUMB;
+
+// ---------- helpers ----------
+const clamp01 = v => Math.max(0, Math.min(1, v));
+const smooth = (a, b, x) => { const t = clamp01((x - a) / (b - a)); return t * t * (3 - 2 * t); };
+const hash = (a, b) => { const s = Math.sin(a * 127.1 + b * 311.7) * 43758.5453; return s - Math.floor(s); };
+const toRGB = c => [0, 2, 4].map(i => parseInt(c.substr(i, 2), 16));
+const lerp3 = (A, B, t) => A.map((v, i) => v + (B[i] - v) * t);
+function rng(seed) {                       // mulberry32: a day's weather is repeatable
+  let a = (seed * 2654435761 + 1) >>> 0;
+  return () => {
+    a = (a + 0x6D2B79F5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+// ---------- weather ----------
+const TYPES = {
+  clear:    { name: 'Clear',         cover: 0.05, prec: null,   wind: 5,  dT: 0 },
+  partly:   { name: 'Partly cloudy', cover: 0.40, prec: null,   wind: 9,  dT: 0 },
+  overcast: { name: 'Overcast',      cover: 0.85, prec: null,   wind: 13, dT: -1 },
+  rain:     { name: 'Rain',          cover: 0.90, prec: 'rain', amt: 0.5, wind: 18, dT: -3 },
+  storm:    { name: 'Thunderstorm',  cover: 1.00, prec: 'rain', amt: 0.9, wind: 38, dT: -4, bolt: true },
+  snow:     { name: 'Snow',          cover: 0.85, prec: 'snow', amt: 0.5, wind: 14, dT: -9 },
+  fog:      { name: 'Fog',           cover: 0.60, prec: null,   wind: 3,  dT: -2, fog: 0.8 },
+};
+const KEYS = Object.keys(TYPES);
+
+// Four weather changes per simulated day, chosen from the day number.
+function forecast(day) {
+  const r = rng(day * 7919 + 13);
+  return [0, 6, 11, 17].map(h => ({ h, type: KEYS[Math.floor(r() * KEYS.length)] }));
+}
+
+// ---------- sky ----------
+const SKY = [
+  [0,    '03050b', '0b0f1f'],
+  [5,    '0c1126', '3b2a4a'],
+  [7,    '3d4f7a', 'f08c6b'],
+  [10,   '2f6fa3', '9fd3ea'],
+  [15,   '2a6294', '8cc7e6'],
+  [18,   '2b2f5e', 'f2876b'],
+  [20.5, '101533', '3a2650'],
+  [24,   '03050b', '0b0f1f'],
+];
+function skyAt(h, cover) {
+  let a = SKY[0], b = SKY[1];
+  for (let i = 0; i < SKY.length - 1; i++) {
+    if (h >= SKY[i][0] && h <= SKY[i + 1][0]) { a = SKY[i]; b = SKY[i + 1]; break; }
+  }
+  const t = (h - a[0]) / ((b[0] - a[0]) || 1);
+  const grey = [88, 96, 108], g = cover * 0.45;   // overcast skies lose colour
+  const mix = (p, q) => lerp3(lerp3(toRGB(p), toRGB(q), t), grey, g).map(Math.round).join(',');
+  return [`rgb(${mix(a[1], b[1])})`, `rgb(${mix(a[2], b[2])})`];
+}
+
+// ---------- the rose's bloom through the day ----------
+function bloom(h) {                       // bud at night, opens by day, folds at dusk
+  return 0.12 + 0.88 * smooth(5, 12, h) * (1 - 0.75 * smooth(17, 21, h));
+}
+
+// ---------- state for one moment ----------
+function state() {
+  const day = Math.floor(clock / DAY) + forcedDay;
+  const h = forcedHour ?? ((clock % DAY) / DAY * 24);
+  const fc = forecast(day);
+  let idx = 0;
+  fc.forEach((s, i) => { if (s.h <= h) idx = i; });
+  const type = forcedWeather && TYPES[forcedWeather] ? forcedWeather : fc[idx].type;
+  const T = TYPES[type];
+  const temp = 14 + 7 * Math.sin(Math.PI * (h - 9) / 12) + T.dT;
+  const wind = Math.round(T.wind * (0.8 + 0.4 * hash(day, 1)));
+  const daylight = smooth(5, 7, h) * (1 - smooth(18, 20, h));
+  return {
+    day, h, T, temp, wind, daylight, cover: T.cover, c: clock,
+    b: bloom(h),
+    nextSeg: idx + 1 < fc.length ? fc[idx + 1] : null,
+  };
+}
+
+// ---------- grid geometry (set in layout) ----------
+let W = 0, H = 0, cols = 0, rows = 0, fs = 10, cw = 6, cwr = 0.6;
+let Rmax = 100, cxp = 0, cyp = 0, gyPx = 0, gr = 0;
+
+const probe = document.createElement('canvas').getContext('2d');
+probe.font = '100px ui-monospace, Menlo, Consolas, "Courier New", monospace';
+cwr = probe.measureText('M').width / 100 || 0.6;
+
+function layout() {
+  W = innerWidth; H = innerHeight;
+  cols = Math.max(60, Math.min(170, Math.floor(W / 8)));
+  fs = W / (cols * cwr);                 // font size so that `cols` characters fill the width
+  cw = fs * cwr;
+  rows = Math.floor(H / fs);
+  pre.style.fontSize = fs + 'px';
+  pre.style.lineHeight = fs + 'px';
+  Rmax = Math.min(W, H) * 0.17;          // rose head radius, in pixels
+  cxp = W * 0.5;
+  cyp = H * 0.40;                        // rose head centre
+  gyPx = H * 0.80;                       // ground line
+  gr = Math.floor(gyPx / fs);
+}
+
+// ---------- draw one frame into a character grid ----------
+function build(st) {
+  const N = cols * rows;
+  const ch = new Array(N).fill(' '), cl = new Array(N).fill('');
+  const set = (x, y, c, k) => {
+    if (x < 0 || y < 0 || x >= cols || y >= rows) return;
+    const i = y * cols + x; ch[i] = c; cl[i] = k;
+  };
+  const X = x => (x + 0.5) * cw, Y = y => (y + 0.5) * fs;
+  const { h, c, T, cover, daylight } = st;
+  const R = Math.min(W, H);
+  const disc = (px, py, rad, chr, k) => {
+    for (let y = Math.floor((py - rad) / fs); y <= Math.ceil((py + rad) / fs); y++)
+      for (let x = Math.floor((px - rad) / cw); x <= Math.ceil((px + rad) / cw); x++)
+        if (Math.hypot(X(x) - px, Y(y) - py) <= rad) set(x, y, chr, k);
+  };
+
+  // 1. stars (night, clear-ish skies)
+  if (1 - daylight > 0.5 && cover < 0.6)
+    for (let y = 0; y < gr; y++)
+      for (let x = 0; x < cols; x++)
+        if (hash(x, y) > 0.985) set(x, y, Math.sin(c * 2.3 + hash(x, y) * 40) > 0 ? '*' : '.', 'star');
+
+  // 2. sun on its arc by day, moon by night
+  const orbit = t => ({ x: W * (0.08 + 0.84 * t), y: gyPx * 0.92 - Math.sin(Math.PI * t) * gyPx * 0.8 });
+  if (h > 5 && h < 19) { const p = orbit((h - 5) / 14); disc(p.x, p.y, R * 0.05, '@', 'sun'); }
+  const hh = h < 5 ? h + 24 : h;
+  if (hh > 19 && hh < 29) { const p = orbit((hh - 19) / 10); disc(p.x, p.y, R * 0.035, 'O', 'moon'); }
+
+  // 3. clouds drift across, more of them as cover grows
+  const NC = 7;
+  for (let k = 0; k < NC; k++) {
+    if (k / NC >= cover) continue;
+    const w = Math.round(cols * (0.09 + hash(k, 5) * 0.07));
+    const speed = (0.4 + hash(k, 3) * 0.8) * (2 + T.wind * 0.3);   // cells per second
+    const span = cols + 2 * w;
+    const cx = ((hash(k, 7) * span + c * speed) % span) - w;
+    const cy = Math.floor(rows * (0.07 + hash(k, 9) * 0.22));
+    const half = w / 2, k2 = cover > 0.8 ? 'cd' : 'cl';
+    for (let x = Math.floor(cx - half); x <= Math.ceil(cx + half); x++) {
+      const d = Math.abs(x - cx);
+      if (d <= half * 0.55) set(x, cy - 1, '.', k2);
+      if (d <= half) set(x, cy, d > half - 1 ? (x < cx ? '(' : ')') : '=', k2);
+      if (d <= half - 1) set(x, cy + 1, '_', k2);
+    }
+  }
+
+  // 4. precipitation (each drop is a fixed seed, moved by the clock)
+  if (T.prec) {
+    const n = Math.floor(cols * rows * 0.03 * T.amt);
+    const slant = T.wind * 0.02;
+    for (let i = 0; i < n; i++) {
+      const x0 = hash(i, 11) * cols, y0 = hash(i, 13) * rows;
+      if (T.prec === 'rain') {
+        const y = (y0 + c * rows * (0.3 + 0.3 * hash(i, 17))) % rows;
+        const x = (x0 + y * slant) % cols;
+        if (y < gr) set(Math.floor(x), Math.floor(y), '/', 'rn');
+      } else {
+        const y = (y0 + c * rows * (0.05 + 0.05 * hash(i, 17))) % rows;
+        const x = ((x0 + Math.sin(c * 0.7 + i) * 1.5) % cols + cols) % cols;
+        if (y < gr) set(Math.floor(x), Math.floor(y), hash(i, 19) > 0.5 ? '*' : '.', 'sn');
+      }
+    }
+  }
+
+  // 5. fog: a drifting band of dots low in the air
+  if (T.fog)
+    for (let y = Math.floor(rows * 0.5); y < gr; y++)
+      for (let x = 0; x < cols; x++)
+        if (hash(x + Math.floor(c * 0.5), y) > 1 - T.fog * 0.25) set(x, y, '.', 'fg');
+
+  // 6. lightning in a storm
+  const slot = Math.floor(c / 5), tt = c - slot * 5;
+  const bolt = !!T.bolt && hash(slot, 23) > 0.45 && tt < 0.14;
+  flashEl.style.opacity = bolt ? 0.35 : 0;
+  if (bolt) {
+    let bx = hash(slot, 29) * cols;
+    for (let y = 0; y < gr; y++) { bx += (hash(y, slot) - 0.5) * 0.9; set(Math.round(bx), y, y % 2 ? '\\' : '/', 'lt'); }
+  }
+
+  // 7. ground: grass line, then soil
+  for (let x = 0; x < cols; x++)
+    set(x, gr, hash(x, 31) > 0.7 ? "'" : (hash(x, 37) > 0.5 ? '"' : '~'), 'g');
+  for (let y = gr + 1; y < rows; y++)
+    for (let x = 0; x < cols; x++)
+      if (hash(x, y + 41) > 0.93) set(x, y, '.', 'soil');
+
+  // 8. stem, sways a little with the wind
+  const b = st.b;
+  const headBottom = cyp + Rmax * 0.9;
+  const sway = Math.sin(c * 0.9) * Rmax * 0.02 * (1 + T.wind / 12);
+  const sxAt = py => cxp + Rmax * 0.10 * Math.sin((gyPx - py) / Rmax * 1.1 + 0.3) + sway;
+  for (let y = Math.floor(headBottom / fs); y < gr; y++)
+    set(Math.floor(sxAt(Y(y)) / cw), y, '|', 'stem');
+
+  // 9. two leaves
+  const leafG = 0.6 + 0.4 * b;
+  [[0.38, -1], [0.62, 1]].forEach(([t, side]) => {
+    const by = gyPx - (gyPx - headBottom) * t;
+    const bx = sxAt(by);
+    const len = Rmax * (0.55 + 0.2 * b) * leafG;
+    const wid = Rmax * 0.08;
+    const dx = side * Math.cos(0.55), dy = -Math.sin(0.55);
+    for (let y = Math.floor((by - len) / fs); y <= Math.ceil((by + len) / fs); y++)
+      for (let x = Math.floor((bx - len) / cw); x <= Math.ceil((bx + len) / cw); x++) {
+        const rx = X(x) - bx, ry = Y(y) - by;
+        const u = (rx * dx + ry * dy) / len;
+        const v = -rx * dy + ry * dx;
+        if (u >= 0 && u <= 1 && Math.abs(v) <= wid * Math.sin(Math.PI * u))
+          set(x, y, side < 0 ? '\\' : '/', 'leaf');
+      }
+  });
+
+  // 10. the rose head: layered petals that spiral outward, sepals below the bloom
+  const K = [1, 0.78, 0.56, 0.36, 0.18];          // petal layer radii, outer to core
+  const RCH = ['%', '&', '8', '@', 'O'];
+  const RK = ['p0', 'p1', 'p2', 'p3', 'p4'];
+  const span = Rmax * 1.35;
+  for (let y = Math.floor((cyp - span) / fs); y <= Math.ceil((cyp + span) / fs); y++)
+    for (let x = Math.floor((cxp - span) / cw); x <= Math.ceil((cxp + span) / cw); x++) {
+      const dx = X(x) - cxp, dy = Y(y) - cyp;
+      const r = Math.hypot(dx, dy) / Rmax;
+      if (r > 1.35) continue;
+      const th = Math.atan2(dy, dx) - r * 1.6;      // the swirl
+      let L = -1;
+      for (let i = 4; i >= 0; i--) {
+        if (r <= b * K[i] * (0.82 + 0.18 * Math.cos(5 * th + i * 0.9))) { L = i; break; }
+      }
+      if (L >= 0) set(x, y, RCH[L], RK[L]);
+      else if (b > 0.35 && r < b * 1.25 && Math.cos(5 * th) > 0.2) set(x, y, '^', 'sep');
+    }
+
+  return { ch, cl };
+}
+
+// ---------- to HTML, grouping runs of one class ----------
+const ESC = { '<': '&lt;', '>': '&gt;', '&': '&amp;' };
+function toHTML({ ch, cl }) {
+  const lines = [];
+  for (let y = 0; y < rows; y++) {
+    let line = '', run = '', runK = '';
+    const flush = () => {
+      if (!run) return;
+      const text = run.replace(/[<>&]/g, m => ESC[m]);
+      line += runK ? `<span class="${runK}">${text}</span>` : text;
+      run = '';
+    };
+    for (let x = 0; x < cols; x++) {
+      const i = y * cols + x;
+      if (cl[i] !== runK) { flush(); runK = cl[i]; }
+      run += ch[i];
+    }
+    flush();
+    lines.push(line);
+  }
+  return lines.join('\n');
+}
+
+// ---------- HUD ----------
+function hud(st) {
+  const hh = Math.floor(st.h), mm = Math.floor((st.h - hh) * 60);
+  const clk = `${String(hh).padStart(2, '0')}:${String(mm).padStart(2, '0')}`;
+  l1.innerHTML = `<b>${clk}</b> · Day ${st.day + 1} · ${st.T.name} · ${st.temp.toFixed(0)}°C · wind ${st.wind} km/h`;
+  const stage = st.b < 0.3 ? 'bud' : st.b < 0.6 ? 'opening' : st.b < 0.9 ? 'blooming' : 'full bloom';
+  const next = st.nextSeg && !forcedWeather
+    ? ` · next: ${TYPES[st.nextSeg.type].name.toLowerCase()} at ${String(st.nextSeg.h).padStart(2, '0')}:00` : '';
+  l2.textContent = `rose: ${stage}${next}`;
+  bar.style.width = (st.h / 24 * 100) + '%';
+}
+
+// ---------- render loop ----------
+function render() {
+  const st = state();
+  pre.innerHTML = toHTML(build(st));
+  const [top, bottom] = skyAt(st.h, st.cover);
+  document.body.style.background = `linear-gradient(${top}, ${bottom})`;
+  hud(st);
+}
+
+let prev = performance.now(), lastDraw = 0;
+function tick(now) {
+  const dt = Math.min(0.1, (now - prev) / 1000);
+  prev = now;
+  if (running) clock += dt;
+  if (now - lastDraw > 1000 / 24) { lastDraw = now; render(); }
+  requestAnimationFrame(tick);
+}
+
+addEventListener('keydown', e => {
+  if (e.code === 'Space') { e.preventDefault(); running = !running; }
+  else if (e.key === 'f' || e.key === 'F') {
+    if (document.fullscreenElement) document.exitFullscreen();
+    else document.documentElement.requestFullscreen?.();
+  }
+  else if (e.key === 'n' || e.key === 'N') { clock = (Math.floor(clock / DAY) + 1) * DAY; render(); }
+});
+addEventListener('resize', () => { layout(); render(); });
+setTimeout(() => { document.getElementById('hint').style.opacity = 0; }, 6000);
+
+layout();
+render();
+if (!THUMB) requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>
