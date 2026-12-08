@@ -661,3 +661,12 @@ artefacts:
     - screensaver
     description: A folded-paper diorama that tours deco Manhattan, Cappadocia, Venice
       and a drowned city, a day of weather in each minute, visited by paper UFOs.
+  polypong:
+    title: Polypong
+    source: games/polypong/polypong.html
+    kind: html
+    created: '2026-12-09T07:28:00+11:00'
+    tags:
+    - game
+    description: Retro Pong against the computer in an arena that gains a side at
+      a time, square to dodecagon, then shrinks back to a triangle.
