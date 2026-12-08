@@ -650,3 +650,12 @@ artefacts:
     description: SAP BRIM and S/4HANA are neither the same nor nested. A diagram of
       where the tables sit.
     created: '2026-10-23T22:18:00+11:00'
+  paper-metropolis-v2:
+    title: Paper Metropolis
+    source: html-screensaver/paper-metropolis/paper-metropolis-v2.html
+    kind: html
+    created: '2026-12-08T12:22:43+11:00'
+    tags:
+    - screensaver
+    description: A folded-paper diorama that tours deco Manhattan, Cappadocia, Venice
+      and a drowned city, a day of weather in each minute, visited by paper UFOs.
