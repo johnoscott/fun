@@ -102,6 +102,7 @@ with the artefact.
 | paper-savanna-rainbow | [paper-savanna-rainbow.html](html-screensaver/paper-savanna-rainbow/paper-savanna-rainbow.html) ([changelog](html-screensaver/paper-savanna-rainbow/CHANGELOG.md)) |
 | phosphor-pasture | [phosphor-pasture.html](html-screensaver/phosphor-pasture/phosphor-pasture.html) ([changelog](html-screensaver/phosphor-pasture/CHANGELOG.md)) |
 | retro-80s-video-games-screensaver | [retro-80s-video-games-screensaver.html](html-screensaver/retro-80s-video-games-screensaver/retro-80s-video-games-screensaver.html) ([changelog](html-screensaver/retro-80s-video-games-screensaver/CHANGELOG.md)) |
+| rose-day | [rose-day.html](html-screensaver/rose-day/rose-day.html) ([changelog](html-screensaver/rose-day/CHANGELOG.md)) |
 | space-news-billboards | [space-news-billboards.html](html-screensaver/space-news-billboards/space-news-billboards.html) ([changelog](html-screensaver/space-news-billboards/CHANGELOG.md)) |
 | spirograph | [spirograph-v1.html](html-screensaver/spirograph/spirograph-v1.html), [spirograph-v2.html](html-screensaver/spirograph/spirograph-v2.html) ([changelog](html-screensaver/spirograph/CHANGELOG.md)) |
 | sputnik-ground-track | [sputnik-ground-track.html](html-screensaver/sputnik-ground-track/sputnik-ground-track.html) ([changelog](html-screensaver/sputnik-ground-track/CHANGELOG.md)) |

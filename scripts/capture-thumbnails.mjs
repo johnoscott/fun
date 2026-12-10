@@ -25,7 +25,7 @@ catch { console.warn('No _site/catalogue.json, so no carousel images. Run npm ru
 const chrome = process.env.CHROME_PATH || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 // Seconds to wait before capturing. Most artefacts look substantial by 10s; these need longer.
 // The Remotion animations loop every 10s, so they are caught mid-animation instead.
-const waits = { 'remotion/agent-pop': 3, 'remotion/bar-chart': 6, 'remotion/countdown': 4.3, 'blazing-peak/artifacts/calendar': 15, 'spirograph-v2': 30, 'warp-wave/cyber-rain.html': 20, 'one-minute-of-light-v2': 35, 'one-minute-of-light-v3': 20 };
+const waits = { 'rose-day': 32, 'remotion/agent-pop': 3, 'remotion/bar-chart': 6, 'remotion/countdown': 4.3, 'blazing-peak/artifacts/calendar': 15, 'spirograph-v2': 30, 'warp-wave/cyber-rain.html': 20, 'one-minute-of-light-v2': 35, 'one-minute-of-light-v3': 20 };
 // The gallery keeps its generated artwork for these: one has nothing worth showing, and Space News
 // shows live news photos that aren't ours to republish.
 const skip = ['experiments/antigravity-smoke1/empty.html', 'html-screensaver/space-news-billboards/space-news-billboards.html'];

@@ -7,6 +7,7 @@ const out = join(root, '_site');
 const ignored = new Set(['.git', '.DS_Store', '.idea', 'node_modules', 'ai', '__pycache__']);
 const categories = { 'html-screensaver': 'Screensavers', remotion: 'Animations', games: 'Games', design: 'Design', 'write-ups': 'Write-ups', experiments: 'Experiments' };
 const descriptions = {
+ 'rose-day': 'One rose in coloured ASCII text, from bud to full bloom and back, through a day of sun, moon and weather in sixty seconds.',
  polypong: 'Retro Pong against the computer in an arena that gains a side at a time, square to dodecagon, then shrinks back to a triangle.',
  'paper-metropolis': 'A folded-paper diorama that tours deco Manhattan, Cappadocia, Venice and a drowned city, a day of weather in each minute, visited by paper UFOs.',
  'misprint-day': 'Seven pop-art cities, from a harbour to a sunken city to a pop-up book, each live a day of weather in 60 seconds, printed with CMYK plates drifting out of register.',
@@ -57,7 +58,7 @@ try {
  for (const line of log.split('\n')) if (line.startsWith('@')) date = line.slice(1); else if (line) added.set(line, date);
 } catch (e) { console.warn(`No Git history, so the carousel won't be ordered by date: ${e.message}`); }
 const now = new Date().toISOString();
-const names = { 'agent-pop': 'Agent Pop', 'bar-chart': 'Animated Bar Chart', countdown: 'Countdown', 'crt-weather-pong': 'CRT Weather Pong', 'chat-surface-streamline': 'Chat Surface Streamline', 'one-minute-of-light': 'One Minute of Light', 'accounts-redesign': 'Accounts Redesign', 'fuji-screensaver': 'Mt. Fuji 24 Hours', 'lemonade-stand-screensaver': 'Lemonade Stand', aquarium: 'Aquarium', cmatrix: 'cmatrix', 'paper-metropolis': 'Paper Metropolis', 'misprint-day': 'Misprint Day', 'paper-savanna': 'Paper Savanna', 'paper-savanna-rainbow': 'Paper Savanna Rainbow', 'paper-savanna-pov': 'Paper Savanna POV', 'origami-fps': 'Origami FPS', 'dna-screensaver': 'DNA', 'mandelbrot-screensaver': 'Mandelbrot', 'evolution-screensaver': 'Evolution', 'lawnmower-screensaver': 'Lawnmower', 'retro-80s-video-games-screensaver': 'Retro arcade', 'vector-combat-screensaver': 'Vector combat' };
+const names = { 'rose-day': "A Rose's Day", 'agent-pop': 'Agent Pop', 'bar-chart': 'Animated Bar Chart', countdown: 'Countdown', 'crt-weather-pong': 'CRT Weather Pong', 'chat-surface-streamline': 'Chat Surface Streamline', 'one-minute-of-light': 'One Minute of Light', 'accounts-redesign': 'Accounts Redesign', 'fuji-screensaver': 'Mt. Fuji 24 Hours', 'lemonade-stand-screensaver': 'Lemonade Stand', aquarium: 'Aquarium', cmatrix: 'cmatrix', 'paper-metropolis': 'Paper Metropolis', 'misprint-day': 'Misprint Day', 'paper-savanna': 'Paper Savanna', 'paper-savanna-rainbow': 'Paper Savanna Rainbow', 'paper-savanna-pov': 'Paper Savanna POV', 'origami-fps': 'Origami FPS', 'dna-screensaver': 'DNA', 'mandelbrot-screensaver': 'Mandelbrot', 'evolution-screensaver': 'Evolution', 'lawnmower-screensaver': 'Lawnmower', 'retro-80s-video-games-screensaver': 'Retro arcade', 'vector-combat-screensaver': 'Vector combat' };
 const titleCase = s => s.replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
 async function walk(dir) {
  let files = [];
