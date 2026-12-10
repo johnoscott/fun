@@ -258,7 +258,9 @@ function build(st) {
   const headBottom = cyp + Rmax * 0.9;
   const sway = Math.sin(c * 0.9) * Rmax * 0.02 * (1 + T.wind / 12);
   const sxAt = py => cxp + Rmax * 0.10 * Math.sin((gyPx - py) / Rmax * 1.1 + 0.3) + sway;
-  for (let y = Math.floor(headBottom / fs); y < gr; y++)
+  // The stem reaches up to the head at its current size, so a closed bud sits on it.
+  const stemTop = cyp + Rmax * b * 0.8;
+  for (let y = Math.floor(stemTop / fs); y < gr; y++)
     set(Math.floor(sxAt(Y(y)) / cw), y, '|', 'stem');
 
   // 9. two leaves
